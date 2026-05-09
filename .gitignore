@@ -1,0 +1,32 @@
+# Build directories
+build/
+bin/
+
+# CMake generated files
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# CMake internal folders
+CMakeFiles/
+
+# Visual Studio Code
+.vscode/
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Object and library files
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Logs
+*.log

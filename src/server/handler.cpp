@@ -1,0 +1,7 @@
+class clientSessionHandler
+{
+    public:
+
+    private:
+        
+};
